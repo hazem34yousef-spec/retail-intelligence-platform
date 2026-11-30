@@ -2,7 +2,7 @@
 
 End-to-end retail analytics on the Superstore dataset: data cleaning and EDA in **Python**, a normalized **MySQL** database with analytical queries, and an interactive **Power BI** dashboard, all built to answer one question: **where does the business make money, and where does it lose it?**
 
-![Executive Overview](images/dashboard_executive_overview.png)
+![Executive Overview](dashboards/Executive-Overview.png)
 
 ## Business Questions
 
@@ -35,7 +35,7 @@ End-to-end retail analytics on the Superstore dataset: data cleaning and EDA in 
 **1. Heavy discounts are where the money is lost.**
 Records sold with a discount of 30% or more are 13.9% of all records and 15.7% of sales, but they lose **$136,021**, equal to about 46.5% of the total net profit. Their margin is -37.3%, against +21.8% for everything else. Records with no discount have a 29.6% margin. All 301 records with an 80% discount are in Office Supplies, and Office Supplies at 70-80% discount lost about $47.2K.
 
-![Products and Discounts](images/dashboard_products_discounts.png)
+![Products and Discounts](dashboards/Products-and-Discounts.png)
 
 **2. Furniture grows sales but barely makes profit.**
 Furniture has $754,748 in sales but only $19,730 profit (2.61% margin), against about 17% for Technology and Office Supplies. Three sub-categories lose money: **Tables (-$17,753)**, **Bookcases (-$3,632)** and **Supplies (-$1,171)**. Copiers is the most profitable sub-category ($56,094 profit, 37.2% margin).
@@ -55,7 +55,7 @@ Using RFM segmentation (9 segments):
 
 *Can't Lose Them* and *At Risk* together are 208 customers (26%) and about 36.5% of total profit, and they have not ordered for roughly 200 to 250 days.
 
-![Customers and RFM](images/dashboard_customers_rfm.png)
+![Customers and RFM](dashboards/Customers-and-RFM.png)
 
 ## Recommendations
 
